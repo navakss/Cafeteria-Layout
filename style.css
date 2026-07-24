@@ -1,0 +1,222 @@
+:root{
+    --primary:#6F4E37;
+    --primary-dark:#4A2F21;
+    --secondary:#D9B382;
+
+    --background:#FFFAF5;
+    --surface:#FFFFFF;
+
+    --text:#2F241F;
+    --muted:#6F625B;
+
+    --border:#EADFD5;
+    --section:#F7EDE4;
+
+    --highlight:#FFE0B8;
+    --hover:#E5C49D;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Poppins,sans-serif;
+}
+
+body{
+    background:var(--background);
+    color:var(--text);
+}
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+}
+
+header{
+    background:var(--primary-dark);
+    color:white;
+    padding:20px 0;
+}
+
+header .container{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+nav{
+    display:flex;
+    gap:30px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:var(--secondary);
+}
+
+.icons{
+    display:flex;
+    gap:20px;
+    font-size:22px;
+}
+
+.hero{
+    height:650px;
+    background:url("cenario.jpg") center/cover;
+    position:relative;
+    display:flex;
+    align-items:center;
+}
+
+.overlay{
+    position:absolute;
+    inset:0;
+    background:rgba(47,36,31,.62);
+}
+
+.hero-content{
+    position:relative;
+    color:white;
+    width:600px;
+    margin-left:8%;
+}
+
+.hero h1{
+    font-size:55px;
+    margin-bottom:20px;
+}
+
+.hero p{
+    margin-bottom:30px;
+}
+
+button{
+    background:var(--secondary);
+    color:var(--text);
+    border:none;
+    padding:15px 30px;
+    cursor:pointer;
+    transition:.3s;
+    border-radius:5px;
+}
+
+button:hover{
+    background:var(--hover);
+}
+
+section{
+    padding:90px 0;
+}
+
+.sobre .container{
+    display:flex;
+    gap:60px;
+    align-items:center;
+}
+
+.imagem{
+    flex:1;
+    height:400px;
+    background:#ddd;
+}
+
+.texto{
+    flex:1;
+}
+
+.categorias{
+    background:var(--section);
+    text-align:center;
+}
+
+.cards{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    margin-top:40px;
+    flex-wrap:wrap;
+}
+
+.card{
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    width:180px;
+    border:1px solid var(--border);
+}
+
+.card i{
+    font-size:40px;
+    color:var(--primary);
+    margin-bottom:15px;
+}
+
+.produtos{
+    text-align:center;
+}
+
+.produto{
+    width:250px;
+    background:white;
+    border:1px solid var(--border);
+    padding:20px;
+    border-radius:10px;
+}
+
+.produto img{
+    width:100%;
+    border-radius:8px;
+}
+
+.produto h3{
+    margin:15px 0;
+}
+
+.contato{
+    background:var(--section);
+}
+
+.contato .container{
+    display:flex;
+    gap:50px;
+}
+
+form{
+    flex:1;
+}
+
+input,
+textarea{
+    width:100%;
+    margin-bottom:15px;
+    padding:15px;
+    border:1px solid var(--border);
+    background:white;
+}
+
+textarea{
+    height:150px;
+    resize:none;
+}
+
+.info{
+    flex:1;
+}
+
+footer{
+    background:var(--primary-dark);
+    color:white;
+    text-align:center;
+    padding:30px;
+}
